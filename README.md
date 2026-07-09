@@ -145,8 +145,6 @@ SSPM wraps any backbone with two additional training phases:
 
 ## Citation
 
-Citation details are available from the associated publication.
-
 ## License
 
 This project is released for academic research purposes.
